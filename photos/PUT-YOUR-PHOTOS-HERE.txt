@@ -1,0 +1,4 @@
+Replace the gallery placeholders by adding:
+photo-1.jpg through photo-6.jpg
+
+Optional hero image: cover.jpg
